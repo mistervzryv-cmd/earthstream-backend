@@ -1,0 +1,77 @@
+{
+  "_comment": "Manual overrides for missing suburban buildings/dachas and corrected floor counts. Hot-reloaded via POST /overrides/reload or automatically on startup.",
+  "height_overrides": [
+    {
+      "id": "bldg_oldcity_block_1",
+      "name": "Icherisheher Limestone Mansion (Corrected)",
+      "levels": 5,
+      "arch_style": "caucasus_middle_east"
+    },
+    {
+      "lat": 40.3669,
+      "lon": 49.8351,
+      "radius_m": 25,
+      "name": "Old City Restored Terrace House",
+      "levels": 4,
+      "height_m": 14.2,
+      "arch_style": "caucasus_middle_east"
+    },
+    {
+      "id": "bldg_gum_villa_1",
+      "name": "Caspian View Villa (3-Story Remodel)",
+      "levels": 3,
+      "arch_style": "caucasus_middle_east"
+    }
+  ],
+  "inject_buildings": [
+    {
+      "id": "override_gum_dacha_north",
+      "name": "Gum Island Coastal Dacha #1",
+      "lat": 40.3204,
+      "lon": 50.0038,
+      "width_m": 15.0,
+      "depth_m": 11.5,
+      "rotation_deg": 24,
+      "levels": 2,
+      "building": "dacha",
+      "arch_style": "caucasus_middle_east"
+    },
+    {
+      "id": "override_gum_dacha_west",
+      "name": "Gum Island Sunset Dacha #2",
+      "lat": 40.3179,
+      "lon": 50.0022,
+      "width_m": 13.5,
+      "depth_m": 10.0,
+      "rotation_deg": -15,
+      "levels": 2,
+      "building": "dacha",
+      "arch_style": "caucasus_middle_east"
+    },
+    {
+      "id": "override_gum_boathouse",
+      "name": "Gum Island Pier Boathouse",
+      "lat": 40.3189,
+      "lon": 49.9999,
+      "width_m": 18.0,
+      "depth_m": 9.0,
+      "rotation_deg": 5,
+      "levels": 1,
+      "height_m": 4.8,
+      "building": "commercial",
+      "arch_style": "caucasus_middle_east"
+    },
+    {
+      "id": "override_icherisheher_courtyard",
+      "name": "Old City Tea House & Courtyard",
+      "lat": 40.36735,
+      "lon": 49.83625,
+      "width_m": 14.0,
+      "depth_m": 12.0,
+      "rotation_deg": 12,
+      "levels": 2,
+      "building": "historic",
+      "arch_style": "caucasus_middle_east"
+    }
+  ]
+}
