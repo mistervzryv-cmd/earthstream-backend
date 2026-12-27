@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: earthstream-backend
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: EARTHSTREAM_DATA_MODE
+        value: live
+      - key: EARTHSTREAM_CACHE_DB_PATH
+        value: /tmp/earthstream_tile_cache.sqlite3
